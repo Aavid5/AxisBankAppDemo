@@ -1,0 +1,64 @@
+name: axis_bank
+description: "Axis Mobile"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  local_auth: ^3.0.1
+  google_fonts: ^8.1.0
+  carousel_slider: ^5.1.2
+  flutter_svg: ^2.0.10+1
+  sqflite: ^2.4.2+1
+  path: ^1.9.1
+  intl: ^0.20.2
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  path_provider: ^2.1.5
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# ── Flutter config ───────────────────────────────────────────────────────────
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - assets/icons/
+
+  fonts:
+    - family: FuturaLT
+      fonts:
+        - asset: assets/fonts/fonnts.com-FuturaLT-Light.ttf
+          weight: 300
+        - asset: assets/fonts/fonnts.com-FuturaLT-Book.ttf
+          weight: 400
+        - asset: assets/fonts/fonnts.com-FuturaLT.ttf
+          weight: 500
+        - asset: assets/fonts/fonnts.com-FuturaLT-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/fonnts.com-FuturaLT-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/fonnts.com-FuturaLT-Heavy.ttf
+          weight: 900
+
+# ── App Launcher Icon ────────────────────────────────────────────────────────
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/mlogo.webp"
+  adaptive_icon_background: "#E3001B"
+  adaptive_icon_foreground: "assets/images/mlogo.webp"
+  min_sdk_android: 21
